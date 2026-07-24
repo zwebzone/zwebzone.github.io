@@ -9,6 +9,14 @@ description: "Conference papers, journal papers, and selected publications."
 
 ### 2026
 
+- **Learning What Not to Learn: Adversarial Disentangled Prompt Tuning for Robust Vision-Language Models**  
+  Yang Chen, **Zhan Zhuang**, Yanbin Wei, Zebin Chen, Hua Liu, Yu Zhang*  
+  ACM MM 2026, Rio de Janeiro, Brazil
+
+- **Curvature-Guided Mixing for MLLM Adaptation**  
+  <u>Jinglong Yang</u>, <u>Jiaxuan He</u>, Wenjian Huang, **Zhan Zhuang**, Jianguo Zhang*  
+  ECCV 2026, Malmö, Sweden
+
 - **NaRA: Noise-Aware LoRA for Parameter-Efficient Fine-Tuning of Diffusion LLMs**  
   Shuaidi Wang, **Zhan Zhuang**, Ruping Huang, and Yu Zhang*  
   ICML 2026, Seoul, South Korea

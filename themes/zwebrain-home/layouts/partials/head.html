@@ -9,8 +9,23 @@
   {{- if .Params.noindex }}
   <meta name="robots" content="noindex, nofollow">
   {{- end }}
+  <script>
+    (function () {
+      try {
+        var key = "zwebrain-page-transition-seen-v2";
+        if (!window.sessionStorage.getItem(key)) {
+          document.documentElement.classList.add("has-page-transition");
+          window.sessionStorage.setItem(key, "1");
+        }
+      } catch (error) {
+        document.documentElement.classList.add("has-page-transition");
+      }
+    }());
+  </script>
   {{- $cssVersion := readFile "themes/zwebrain-home/static/css/main.css" | sha256 -}}
   <link rel="stylesheet" href="{{ "css/main.css" | relURL }}?v={{ $cssVersion }}">
   <script src="{{ "js/background-lines.js" | relURL }}" defer></script>
   <script src="{{ "js/music-tooltips.js" | relURL }}" defer></script>
+  {{- $portraitJsVersion := readFile "themes/zwebrain-home/static/js/portrait-easter-egg.js" | sha256 -}}
+  <script src="{{ "js/portrait-easter-egg.js" | relURL }}?v={{ $portraitJsVersion }}" defer></script>
 </head>

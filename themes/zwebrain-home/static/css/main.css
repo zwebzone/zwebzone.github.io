@@ -54,6 +54,23 @@ body {
   position: relative;
 }
 
+html.has-page-transition .site-shell,
+html.has-page-transition .site-footer {
+  animation: page-open 1500ms cubic-bezier(0.72, 0, 0.28, 1) 90ms both;
+}
+
+@keyframes page-open {
+  0% {
+    clip-path: inset(0 100% 0 0);
+    opacity: 0;
+  }
+
+  100% {
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+  }
+}
+
 a {
   color: var(--accent);
   text-decoration-thickness: 0.08em;
@@ -1069,6 +1086,8 @@ h1 {
 
 .page-portrait {
   margin: 0;
+  overflow: hidden;
+  position: relative;
 }
 
 .page-portrait img {
@@ -1078,7 +1097,62 @@ h1 {
   display: block;
   height: auto;
   object-fit: cover;
+  transform-origin: center;
   width: 100%;
+}
+
+.page-portrait img:hover,
+.page-portrait img:focus-visible {
+  animation: portrait-wiggle 460ms ease-in-out;
+}
+
+.page-portrait img.is-draining {
+  animation: portrait-drain-away 6.2s ease-in forwards;
+  pointer-events: none;
+}
+
+@keyframes portrait-wiggle {
+  0%, 100% {
+    transform: rotate(0deg) translate(0, 0);
+  }
+
+  20% {
+    transform: rotate(-1.8deg) translate(-1px, 0);
+  }
+
+  40% {
+    transform: rotate(1.6deg) translate(1px, -1px);
+  }
+
+  60% {
+    transform: rotate(-1.1deg) translate(-1px, 1px);
+  }
+
+  80% {
+    transform: rotate(0.9deg) translate(1px, 0);
+  }
+}
+
+@keyframes portrait-drain-away {
+  0% {
+    clip-path: inset(0 0 0 0);
+    filter: saturate(1) blur(0);
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  42% {
+    filter: saturate(0.75) blur(0.5px);
+    opacity: 0.72;
+    transform: translateY(0.45rem) scale(0.99);
+  }
+
+  100% {
+    clip-path: inset(0 0 100% 0);
+    filter: saturate(0.2) blur(2.4px);
+    opacity: 0.08;
+    transform: translateY(1.8rem) scale(0.96);
+  }
 }
 
 .item-list {
@@ -1368,6 +1442,30 @@ h1 {
 
 .photo-page-arrow-next {
   right: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-shell,
+  .site-footer {
+    animation: none;
+  }
+
+  .site-shell,
+  .site-footer {
+    clip-path: none;
+    opacity: 1;
+  }
+
+  .page-portrait img:hover,
+  .page-portrait img:focus-visible,
+  .page-portrait img.is-draining {
+    animation: none;
+  }
+
+  .page-portrait img.is-draining {
+    opacity: 1;
+    pointer-events: auto;
+  }
 }
 
 @media (max-width: 800px) {

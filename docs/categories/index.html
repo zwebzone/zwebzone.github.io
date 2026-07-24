@@ -2,9 +2,22 @@
 <html lang="en-us"><head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1"><title>Categories | zwebrain</title>
-  <meta name="description" content="Is it everything or is it just that I am insane?"><link rel="stylesheet" href="/css/main.css?v=7b0e6b6b9ecd4b4a9a703d75dbc610463483d1547c09c096a31665e7b640d399">
+  <meta name="description" content="Is it everything or is it just that I am insane?">
+  <script>
+    (function () {
+      try {
+        var key = "zwebrain-page-transition-seen-v2";
+        if (!window.sessionStorage.getItem(key)) {
+          document.documentElement.classList.add("has-page-transition");
+          window.sessionStorage.setItem(key, "1");
+        }
+      } catch (error) {
+        document.documentElement.classList.add("has-page-transition");
+      }
+    }());
+  </script><link rel="stylesheet" href="/css/main.css?v=288a6ec48ef4c7214da132601d483ec3c3c6f2da2a11219ffd7dbe1cac2b4a47">
   <script src="/js/background-lines.js" defer></script>
-  <script src="/js/music-tooltips.js" defer></script>
+  <script src="/js/music-tooltips.js" defer></script><script src="/js/portrait-easter-egg.js?v=3b01bb08d4ccc609b2e3cac3388c007bb70b1394da540ca2cc359232bd986f8d" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>

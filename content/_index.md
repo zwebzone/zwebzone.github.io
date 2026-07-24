@@ -25,6 +25,14 @@ Before joining CityUHK, I received my B.Eng. from SUSTech, with early exploratio
 
 <div class="news-box">
   <div class="news-row">
+    <time class="news-date" datetime="2026-07">2026 July</time>
+    <p>One paper got accepted by ACM MM 2026.</p>
+  </div>
+  <div class="news-row">
+    <time class="news-date" datetime="2026-06">2026 June</time>
+    <p>One paper got accepted by ECCV 2026.</p>
+  </div>
+  <div class="news-row">
     <time class="news-date" datetime="2026-05">2026 May</time>
     <p>Two papers got accepted by ICML 2026.</p>
   </div>
@@ -37,11 +45,11 @@ Before joining CityUHK, I received my B.Eng. from SUSTech, with early exploratio
     <p>One paper got accepted by ICLR 2026.</p>
   </div>
   <div class="news-row">
-    <time class="news-date" datetime="2025-09">2025 Sept</time>
+    <time class="news-date" datetime="2025-09">2025 Sep</time>
     <p>One paper got accepted by NeurIPS 2025.</p>
   </div>
   <div class="news-row">
-    <time class="news-date" datetime="2025-06">2025 Jun</time>
+    <time class="news-date" datetime="2025-06">2025 June</time>
     <p>One paper got accepted by ICCV 2025.</p>
   </div>
   <div class="news-row">
@@ -57,7 +65,7 @@ Before joining CityUHK, I received my B.Eng. from SUSTech, with early exploratio
     <p>One paper got accepted by AAAI 2025 for oral presentation (top 3.7%).</p>
   </div>
   <div class="news-row">
-    <time class="news-date" datetime="2024-09">2024 Sept</time>
+    <time class="news-date" datetime="2024-09">2024 Sep</time>
     <p>One paper got accepted by NeurIPS 2024.</p>
   </div>
   <div class="news-row">
