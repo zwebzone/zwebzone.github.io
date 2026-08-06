@@ -10,7 +10,7 @@ description: "Conference papers, journal papers, and selected publications."
 ### 2026
 
 - **Learning What Not to Learn: Adversarial Disentangled Prompt Tuning for Robust Vision-Language Models**  
-  Yang Chen, **Zhan Zhuang**, Yanbin Wei, Zebin Chen, Hua Liu, Yu Zhang*  
+  Yang Chen, **Zhan Zhuang**, Yanbin Wei, Zebin Chen, Hua Liu*, Yu Zhang*  
   ACM MM 2026, Rio de Janeiro, Brazil
 
 - **Curvature-Guided Mixing for MLLM Adaptation**  

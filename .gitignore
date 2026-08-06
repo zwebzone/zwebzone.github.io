@@ -2,3 +2,5 @@ public/
 resources/_gen/
 .hugo_build.lock
 hugo-server.*.log
+photo_originals/
+static/images/photos/

@@ -1,5 +1,7 @@
 # Optional metadata for the Photo page.
-# Images are read automatically from static/images/photos/<character>/.
+# Display images are read automatically from static/images/photos_display/<character>/.
+# Keep original high-resolution files locally under photo_originals/<character>/,
+# then run scripts/resize-photos.ps1 after adding or updating originals.
 # Add fields under the matching character and filename when metadata is ready.
 #
 # Example:

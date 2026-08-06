@@ -38,7 +38,9 @@
 
     <div class="photo-gallery-frame" data-photo-gallery data-photo-page-size="6">
       {{- range $index, $character := $characters }}
-        {{- $dirPath := printf "static/images/photos/%s" $character.dir -}}
+        {{- $displayDirPath := printf "static/images/photos_display/%s" $character.dir -}}
+        {{- $legacySourceDirPath := printf "static/images/photos/%s" $character.dir -}}
+        {{- $galleryDirPath := cond (fileExists $displayDirPath) $displayDirPath $legacySourceDirPath -}}
         {{- $characterMetadata := default dict (index $metadata $character.id) -}}
         <section
           class="photo-character-panel"
@@ -50,33 +52,45 @@
           {{ if ne $index 0 }}hidden{{ end }}
         >
           <div class="photo-grid">
-            {{- range $photoIndex, $file := sort (readDir $dirPath) "Name" "asc" }}
-              {{- if and (not $file.IsDir) (in (slice ".jpg" ".jpeg" ".png" ".webp") (lower (path.Ext $file.Name))) }}
-                {{- $photoNumber := add $photoIndex 1 -}}
-                {{- $meta := default dict (index $characterMetadata $file.Name) -}}
-                {{- $title := default (printf "%s #%d" $character.name $photoNumber) $meta.title -}}
-                <figure class="photo-card" tabindex="0" data-photo-item>
-                  <img
-                    src="{{ printf "/images/photos/%s/%s" $character.dir $file.Name | relURL }}"
-                    alt="{{ default $title $meta.alt }}"
-                    loading="lazy"
-                  >
-                  <figcaption class="photo-overlay">
-                    <span class="photo-title">{{ $title }}</span>
-                    {{- with $meta.date }}
-                      <span class="photo-detail">{{ . }}</span>
-                    {{- end }}
-                    {{- with $meta.location }}
-                      <span class="photo-detail">{{ . }}</span>
-                    {{- end }}
-                    {{- with $meta.camera }}
-                      <span class="photo-detail">{{ . }}</span>
-                    {{- end }}
-                    {{- with $meta.caption }}
-                      <span class="photo-caption">{{ . }}</span>
-                    {{- end }}
-                  </figcaption>
-                </figure>
+            {{- if fileExists $galleryDirPath }}
+              {{- $photoFiles := slice -}}
+              {{- range $file := readDir $galleryDirPath }}
+                {{- if and (not $file.IsDir) (in (slice ".jpg" ".jpeg" ".png" ".webp") (lower (path.Ext $file.Name))) }}
+                  {{- $fileNumber := int (path.BaseName $file.Name) -}}
+                  {{- $photoFiles = $photoFiles | append (dict "number" $fileNumber "file" $file) -}}
+                {{- end }}
+              {{- end }}
+              {{- range $photoIndex, $photoEntry := sort $photoFiles "number" "asc" }}
+                {{- $file := $photoEntry.file -}}
+                {{- if $file }}
+                  {{- $photoNumber := add $photoIndex 1 -}}
+                  {{- $meta := default dict (index $characterMetadata $file.Name) -}}
+                  {{- $title := default (printf "%s #%d" $character.name $photoNumber) $meta.title -}}
+                  {{- $displayFilePath := printf "%s/%s" $displayDirPath $file.Name -}}
+                  {{- $imageBasePath := cond (fileExists $displayFilePath) "images/photos_display" "images/photos" -}}
+                  <figure class="photo-card" tabindex="0" data-photo-item>
+                    <img
+                      src="{{ printf "/%s/%s/%s" $imageBasePath $character.dir $file.Name | relURL }}"
+                      alt="{{ default $title $meta.alt }}"
+                      loading="lazy"
+                    >
+                    <figcaption class="photo-overlay">
+                      <span class="photo-title">{{ $title }}</span>
+                      {{- with $meta.date }}
+                        <span class="photo-detail">{{ . }}</span>
+                      {{- end }}
+                      {{- with $meta.location }}
+                        <span class="photo-detail">{{ . }}</span>
+                      {{- end }}
+                      {{- with $meta.camera }}
+                        <span class="photo-detail">{{ . }}</span>
+                      {{- end }}
+                      {{- with $meta.caption }}
+                        <span class="photo-caption">{{ . }}</span>
+                      {{- end }}
+                    </figcaption>
+                  </figure>
+                {{- end }}
               {{- end }}
             {{- end }}
           </div>
