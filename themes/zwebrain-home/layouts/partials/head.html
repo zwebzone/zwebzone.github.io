@@ -24,8 +24,10 @@
   </script>
   {{- $cssVersion := readFile "themes/zwebrain-home/static/css/main.css" | sha256 -}}
   <link rel="stylesheet" href="{{ "css/main.css" | relURL }}?v={{ $cssVersion }}">
-  <script src="{{ "js/background-lines.js" | relURL }}" defer></script>
-  <script src="{{ "js/music-tooltips.js" | relURL }}" defer></script>
+  {{- $backgroundJsVersion := readFile "themes/zwebrain-home/static/js/background-lines.js" | sha256 -}}
+  <script src="{{ "js/background-lines.js" | relURL }}?v={{ $backgroundJsVersion }}" defer></script>
+  {{- $musicTooltipsJsVersion := readFile "themes/zwebrain-home/static/js/music-tooltips.js" | sha256 -}}
+  <script src="{{ "js/music-tooltips.js" | relURL }}?v={{ $musicTooltipsJsVersion }}" defer></script>
   {{- $portraitJsVersion := readFile "themes/zwebrain-home/static/js/portrait-easter-egg.js" | sha256 -}}
   <script src="{{ "js/portrait-easter-egg.js" | relURL }}?v={{ $portraitJsVersion }}" defer></script>
 </head>

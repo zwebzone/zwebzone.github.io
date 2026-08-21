@@ -9,6 +9,10 @@ description: "Conference papers, journal papers, and selected publications."
 
 ### 2026
 
+- **One-Token Verification for Reasoning Correctness Estimation**  
+  **Zhan Zhuang**, Xiequn Wang, Zebin Chen, Feiyang Ye, Ying Wei*, Kede Ma*, Yu Zhang*  
+  EMNLP 2026 (Main), Budapest, Hungary
+
 - **Learning What Not to Learn: Adversarial Disentangled Prompt Tuning for Robust Vision-Language Models**  
   Yang Chen, **Zhan Zhuang**, Yanbin Wei, Zebin Chen, Hua Liu*, Yu Zhang*  
   ACM MM 2026, Rio de Janeiro, Brazil

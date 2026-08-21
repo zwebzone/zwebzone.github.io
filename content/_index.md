@@ -25,6 +25,10 @@ Before joining CityUHK, I received my B.Eng. from SUSTech, with early exploratio
 
 <div class="news-box">
   <div class="news-row">
+    <time class="news-date" datetime="2026-08">2026 Aug</time>
+    <p>One paper got accepted by EMNLP 2026 Main Conference.</p>
+  </div>
+  <div class="news-row">
     <time class="news-date" datetime="2026-07">2026 July</time>
     <p>One paper got accepted by ACM MM 2026.</p>
   </div>

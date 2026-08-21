@@ -17,8 +17,16 @@
     );
   }
 
-  function appendStyledEvent(line, event) {
-    const parts = event.split(/(MyGO!!!!!|Ave Mujica|RAISE A SUILEN)/g);
+  function appendStyledTitle(line, title) {
+    if (isZutomayoEvent(title)) {
+      const span = document.createElement("span");
+      span.className = "is-zutomayo";
+      span.textContent = title;
+      line.appendChild(span);
+      return;
+    }
+
+    const parts = title.split(/(MyGO!!!!!|Ave Mujica|RAISE A SUILEN)/g);
 
     parts.forEach((part) => {
       if (!part) {
@@ -38,6 +46,17 @@
     });
   }
 
+  function appendStyledEvent(line, event) {
+    const titleMatch = event.match(/^(\d{2}\.\d{2}\s*·\s*)(.+)$/);
+    if (!titleMatch) {
+      appendStyledTitle(line, event);
+      return;
+    }
+
+    line.appendChild(document.createTextNode(titleMatch[1]));
+    appendStyledTitle(line, titleMatch[2]);
+  }
+
   cities.forEach((city) => {
     if (city.querySelector(".music-tooltip")) {
       return;
@@ -53,9 +72,6 @@
       const cleanEvent = event.replace("[ticketed]", "").trim();
       const line = document.createElement("span");
       line.className = "music-tooltip-line";
-      if (isZutomayoEvent(cleanEvent)) {
-        line.classList.add("is-zutomayo");
-      }
       if (isTicketed) {
         line.classList.add("is-ticketed");
       }

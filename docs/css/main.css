@@ -854,7 +854,7 @@ h1 {
   z-index: 5;
 }
 
-.music-tooltip-line.is-zutomayo {
+.music-tooltip-line .is-zutomayo {
   color: var(--accent);
   font-weight: 760;
 }

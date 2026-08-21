@@ -51,7 +51,7 @@ My live experiences so far:
     <span class="music-city" style="--x: 57%; --y: 23%; --dot-size: 0.98rem; --label-x: 0.2rem; --tip-y: 5.6rem;" tabindex="0" data-events="04.20 · 放课后大作战&#10;12.21 · 冬日暖音 ACG">
       <span class="music-dot"></span><span class="music-city-name">北京</span>
     </span>
-    <span class="music-city" style="--x: 76%; --y: 57%; --dot-size: 1.12rem; --label-x: 0.25rem; --tip-x: -3.8rem;" tabindex="0" data-events="05.05 · 音律联觉 · 不觅浪尘&#10;08.09 · 瞬时清醒梦 [ticketed]&#10;10.11 · MyGO!!!!!×Ave Mujica&#10;10.12 · MyGO!!!!!×Ave Mujica">
+    <span class="music-city" style="--x: 76%; --y: 57%; --dot-size: 1.12rem; --label-x: 0.25rem; --tip-x: -3.8rem;" tabindex="0" data-events="05.05 · 音律联觉 · 不觅浪尘&#10;08.09 · 瞬时清醒梦&#10;10.11 · MyGO!!!!!×Ave Mujica&#10;10.12 · MyGO!!!!!×Ave Mujica">
       <span class="music-dot"></span><span class="music-city-name">上海</span>
     </span>
     <span class="music-city" style="--x: 67%; --y: 63%; --dot-size: 1.12rem; --label-x: -3.8rem; --label-y: 0.35rem;" tabindex="0" data-events="03.27 · 瞬时深夜所有制&#10;05.02 · 夜晚无法回避&#10;10.04 · 我有夜夜夜症&#10;10.05 · ACG 乐队拼盘">
@@ -63,7 +63,7 @@ My live experiences so far:
     <span class="music-city" style="--x: 57%; --y: 82%; --dot-size: 1.42rem; --label-x: 0.35rem; --label-y: -0.65rem;" tabindex="0" data-events="01.01 · 夜一乐队&#10;05.30 · ゲシュタルト乙女&#10;06.28 · 冲破次元壁 · 音律狂想&#10;09.19 · ヒトリエ&#10;10.13 · 张韶涵&#10;10.19 · ChiliChill&#10;10.26 · あたらよ&#10;12.27 · ACG 动物派对">
       <span class="music-dot"></span><span class="music-city-name">深圳</span>
     </span>
-    <span class="music-city" style="--x: 64%; --y: 89%; --dot-size: 1.36rem; --label-x: 0.2rem; --label-y: 0.4rem;" tabindex="0" data-events="05.20 · ピノキオピー&#10;06.06 · ずっと真夜中でいいのに。&#10;06.11 · ずっと真夜中でいいのに。&#10;08.14 · RAISE A SUILEN [ticketed]&#10;08.15 · RAISE A SUILEN [ticketed]&#10;11.07 · milet&#10;12.26 · YOASOBI">
+    <span class="music-city" style="--x: 64%; --y: 89%; --dot-size: 1.36rem; --label-x: 0.2rem; --label-y: 0.4rem;" tabindex="0" data-events="05.20 · ピノキオピー&#10;06.06 · ずっと真夜中でいいのに。&#10;06.11 · ずっと真夜中でいいのに。&#10;08.14 · RAISE A SUILEN&#10;08.15 · RAISE A SUILEN&#10;11.07 · milet&#10;12.26 · YOASOBI">
       <span class="music-dot"></span><span class="music-city-name">香港</span>
     </span>
     <span class="music-city" style="--x: 33%; --y: 78%; --dot-size: 0.78rem; --label-x: -3.4rem; --label-y: 0.65rem;" tabindex="0" data-events="03.23 · 泡泡岛音乐与艺术节">
