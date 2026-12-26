@@ -1,11 +1,13 @@
 ---
 title: "Zhan Zhuang (庄湛)"
-description: "Ph.D. candidate at the City University of Hong Kong."
+description: |-
+  Incoming Lecturer, Tianjin University
+  Research Consultant, MemoraX AI
 aliases:
   - /home/
 image: "/images/red.jpg"
 imageAlt: "Personal homepage image"
-contact: "12250063 [at] mail.sustech.edu.cn"
+contact: "zwebrain [at] gmail.com, 12250063 [at] mail.sustech.edu.cn"
 profile_links:
   - name: "Google Scholar"
     url: "https://scholar.google.com/citations?user=YC7hQdIAAAAJ"
@@ -17,13 +19,21 @@ profile_links:
     url: "https://github.com/zwebzone"
 ---
 
-I am currently a Ph.D. candidate at the City University of Hong Kong and advised by Professors [Kede Ma](https://kedema.org/) (马柯德), [Ying Wei](https://wei-ying.net/) (魏颖), and [Yu Zhang](https://yuzhanghk.github.io/) (张宇). My research centers on building adaptive, efficient, and evolving AI systems, with current interests in agentic memory, efficient LLM adaptation (PEFT, RLVR, KV cache), deep generative models, transfer/meta/continual learning, and AI for science.
+**Dr. Zhan Zhuang** studies the fundamental principles of learning and memory in foundation models. His research focuses on long-term memory, continual learning, and efficient adaptation, with particular interests in agentic memory, next-generation neural architectures (e.g., linear attention), efficient KV caching, and emerging learning paradigms such as heterotelic learning. He is also interested in deep generative models and AI for science. He has co-authored more than 20 papers, including work accepted at leading machine learning conferences such as NeurIPS, ICML, and ICLR.
 
-Before joining CityUHK, I received my B.Eng. from SUSTech, with early explorations in high-performance computing, augmented reality, blockchain, games, and software engineering.
+He received his Ph.D. from the City University of Hong Kong, advised by Professors [Kede Ma](https://kedema.org/) (马柯德), [Ying Wei](https://wei-ying.net/) (魏颖), and [Yu Zhang](https://yuzhanghk.github.io/) (张宇). Before that, he earned his B.Eng. from SUSTech, where he began exploring high-performance computing, augmented reality, blockchain, games, and software engineering.
 
 ## News
 
 <div class="news-box">
+  <div class="news-row">
+    <time class="news-date" datetime="2026-12">2026 Dec</time>
+    <p>Three papers got accepted by ICLR 2027.</p>
+  </div>
+  <div class="news-row">
+    <time class="news-date" datetime="2026-09-10">2026 Sep 10</time>
+    <p>Successfully defended my Ph.D. thesis!</p>
+  </div>
   <div class="news-row">
     <time class="news-date" datetime="2026-08">2026 Aug</time>
     <p>One paper got accepted by EMNLP 2026 Main Conference.</p>
@@ -82,10 +92,10 @@ Before joining CityUHK, I received my B.Eng. from SUSTech, with early exploratio
 
 <div class="education-list">
   <div class="education-row" tabindex="0" data-motto="敬業樂群 (Officium et Civitas)">
-    <div class="education-period">2022 - Present</div>
+    <div class="education-period">2022 - 2026</div>
     <div>
       <strong>City University of Hong Kong (CityUHK) </strong>
-      <p>Ph.D. candidate, advised by Professors Kede Ma, Ying Wei, and Yu Zhang.</p>
+      <p>Ph.D., advised by Professors Kede Ma, Ying Wei, and Yu Zhang.</p>
     </div>
   </div>
   <div class="education-row" tabindex="0" data-motto="明德求是，日新自强 (Virtue, Truth, Advance)">

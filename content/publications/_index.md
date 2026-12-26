@@ -7,43 +7,57 @@ description: "Conference papers, journal papers, and selected publications."
 
 ## Conference Papers
 
+### 2027
+
+- **STAMP: Learning Cross-Session Memory in Native Recurrent States**  
+  **Zhan Zhuang**, Qiyu Wu, Jinyi Liu, Han Luo, Yang Chen, Xiequn Wang, Yan Zheng, Dong Li, Yu Zhang, Jianye Hao, Kede Ma  
+  ICLR 2027, San Francisco, USA
+
+- **Beyond the Final Embedding: Retrieving Memories from Token-Level Evidence** ([arXiv](https://arxiv.org/abs/2610.13277))  
+  Han Luo, **Zhan Zhuang**, Xu He, Jujia Zhao, Yu Li, Suqin Yuan, Dong Li, Lei Feng  
+  ICLR 2027, San Francisco, USA
+
+- **NEAR: Neighborhood-Aware Residuals for Memory Retrieval** ([arXiv](https://arxiv.org/abs/2610.13314))  
+  Han Luo, **Zhan Zhuang**, Xu He, Jujia Zhao, Yu Li, Suqin Yuan, Dong Li, Lei Feng  
+  ICLR 2027, San Francisco, USA
+
 ### 2026
 
-- **One-Token Verification for Reasoning Correctness Estimation**  
+- **One-Token Verification for Reasoning Correctness Estimation** ([PDF](https://aclanthology.org/2026.emnlp-main.519.pdf))  
   **Zhan Zhuang**, Xiequn Wang, Zebin Chen, Feiyang Ye, Ying Wei*, Kede Ma*, Yu Zhang*  
   EMNLP 2026 (Main), Budapest, Hungary
 
-- **Learning What Not to Learn: Adversarial Disentangled Prompt Tuning for Robust Vision-Language Models**  
+- **Learning What Not to Learn: Adversarial Disentangled Prompt Tuning for Robust Vision-Language Models** ([arXiv](https://arxiv.org/abs/2608.17306))  
   Yang Chen, **Zhan Zhuang**, Yanbin Wei, Zebin Chen, Hua Liu*, Yu Zhang*  
   ACM MM 2026, Rio de Janeiro, Brazil
 
-- **Curvature-Guided Mixing for MLLM Adaptation**  
+- **Curvature-Guided Mixing for MLLM Adaptation** ([arXiv](https://arxiv.org/abs/2606.24963))  
   <u>Jinglong Yang</u>, <u>Jiaxuan He</u>, Wenjian Huang, **Zhan Zhuang**, Jianguo Zhang*  
   ECCV 2026, Malmö, Sweden
 
-- **NaRA: Noise-Aware LoRA for Parameter-Efficient Fine-Tuning of Diffusion LLMs**  
+- **NaRA: Noise-Aware LoRA for Parameter-Efficient Fine-Tuning of Diffusion LLMs** ([arXiv](https://arxiv.org/abs/2605.29716))  
   Shuaidi Wang, **Zhan Zhuang**, Ruping Huang, and Yu Zhang*  
   ICML 2026, Seoul, South Korea
 
-- **Rethinking the Flow-Based Gradual Domain Adaption: A Semi-Dual Optimal Transport Perspective**  
+- **Rethinking the Flow-Based Gradual Domain Adaption: A Semi-Dual Optimal Transport Perspective** ([arXiv](https://arxiv.org/abs/2602.01179))  
   Zhichao Chen, **Zhan Zhuang**, Yunfei Teng, Hao Wang, Fangyikang Wang, Zhengnan Li, Tianqiao Liu, Haoxuan Li*, Zhouchen Lin*  
   ICML 2026, Seoul, South Korea
 
-- **HAD: Heterogeneity-Aware Distillation for Lifelong Heterogeneous Learning**  
+- **HAD: Heterogeneity-Aware Distillation for Lifelong Heterogeneous Learning** ([PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_HAD_Heterogeneity-Aware_Distillation_for_Lifelong_Heterogeneous_Learning_CVPR_2026_paper.pdf))  
   <u>Xuerui Zhang</u>, <u>Xuehao Wang</u>, **Zhan Zhuang**, Linglan Zhao, Ziyue Li, Xinmin Zhang, Zhihuan Song, and Yu Zhang*  
   CVPR 2026, Denver, Colorado, USA
 
-- **MoSA: Mosaic Shared Adaptation of Large Language Models**  
+- **MoSA: Mosaic Shared Adaptation of Large Language Models** ([PDF](https://openreview.net/pdf?id=jg8JIKBAlb))  
   <u>Xiequn Wang</u>, <u>**Zhan Zhuang**</u>, Shengda Luo, and Yu Zhang*  
   ICLR 2026, Rio de Janeiro, Brazil
 
 ### 2025
 
-- **MoPFormer: Motion-Primitive Transformer for Wearable-Sensor Activity Recognition**  
+- **MoPFormer: Motion-Primitive Transformer for Wearable-Sensor Activity Recognition** ([PDF](https://proceedings.neurips.cc/paper_files/paper/2025/file/37ecb317d11004f77defbca54ef3b928-Paper-Conference.pdf))  
   <u>Hao Zhang</u>, <u>**Zhan Zhuang**</u>, Xuehao Wang, Xiaodong Yang, Yu Zhang*  
   NeurIPS 2025, San Diego, USA
 
-- **PLAN: Proactive Low-Rank Allocation for Continual Learning**  
+- **PLAN: Proactive Low-Rank Allocation for Continual Learning** ([PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_PLAN_Proactive_Low-Rank_Allocation_for_Continual_Learning_ICCV_2025_paper.pdf))  
   <u>Xiequn Wang</u>, <u>**Zhan Zhuang**</u>, and Yu Zhang*  
   ICCV 2025, Honolulu, USA
 

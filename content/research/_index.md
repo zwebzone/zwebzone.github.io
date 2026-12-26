@@ -3,8 +3,6 @@ title: "Research"
 description: "Adaptive, evolving, and scientifically useful AI systems."
 ---
 
-My research focuses on building AI systems that can adapt, remember, evolve, and transfer across changing tasks, domains, modalities, and scientific problems. Some of these directions are reflected in my publications; others are active interests that I am currently exploring.
-
 ## Current Interests
 
 ### Agentic Memory and Evolving Agent Systems

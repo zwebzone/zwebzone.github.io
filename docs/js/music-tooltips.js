@@ -1,4 +1,22 @@
 (function () {
+  document.querySelectorAll(".music-layout").forEach((layout) => {
+    const map = layout.querySelector(".music-map");
+    const albums = layout.querySelector(".music-album-grid");
+    if (!map || !albums) {
+      return;
+    }
+
+    function syncAlbumSize() {
+      layout.style.setProperty("--music-square-size", `${map.getBoundingClientRect().width}px`);
+    }
+
+    if (typeof ResizeObserver !== "undefined") {
+      const observer = new ResizeObserver(syncAlbumSize);
+      observer.observe(map);
+    }
+    syncAlbumSize();
+  });
+
   const cities = document.querySelectorAll(".music-city[data-events]");
   const zutomayoKeywords = [
     "\u771f\u591c\u4e2d",
@@ -18,6 +36,14 @@
   }
 
   function appendStyledTitle(line, title) {
+    if (title.includes("\u6587\u798d\u4f1d\u96f7")) {
+      const span = document.createElement("span");
+      span.className = "is-bunkadenrai";
+      span.textContent = title;
+      line.appendChild(span);
+      return;
+    }
+
     if (isZutomayoEvent(title)) {
       const span = document.createElement("span");
       span.className = "is-zutomayo";
@@ -88,5 +114,31 @@
     });
 
     city.appendChild(tooltip);
+
+    const map = city.closest(".music-map");
+    function fitTooltip() {
+      if (!map) {
+        return;
+      }
+
+      const bounds = map.getBoundingClientRect();
+      const minLeft = bounds.left + 8;
+      const maxRight = bounds.right - 8;
+      tooltip.style.setProperty("--tip-max-width", `${maxRight - minLeft}px`);
+
+      const previousNudge = parseFloat(tooltip.style.getPropertyValue("--tip-nudge-x")) || 0;
+      const rect = tooltip.getBoundingClientRect();
+      const baseLeft = rect.left - previousNudge;
+      const left = Math.max(minLeft, Math.min(baseLeft, maxRight - rect.width));
+      tooltip.style.setProperty("--tip-nudge-x", `${left - baseLeft}px`);
+    }
+
+    city.addEventListener("mouseenter", fitTooltip);
+    city.addEventListener("focus", fitTooltip);
+    if (typeof ResizeObserver !== "undefined" && map) {
+      const observer = new ResizeObserver(fitTooltip);
+      observer.observe(map);
+    }
+    fitTooltip();
   });
 })();

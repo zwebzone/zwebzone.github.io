@@ -7,10 +7,16 @@ theme = 'zwebrain-home'
 [markup.goldmark.renderer]
   unsafe = true
 
+# Keep the sidebar in sync across pages during local previews.
+[[server.headers]]
+  for = '/**'
+  [server.headers.values]
+    Cache-Control = 'no-store'
+
 [params]
   description = 'Is it everything or is it just that I am insane?'
-  role = 'Ph.D. Candidate'
-  affiliation = 'City University of Hong Kong'
+  role = 'Incoming Lecturer'
+  affiliation = 'Tianjin University'
 
 [[menu.main]]
   name = 'About'
@@ -27,11 +33,6 @@ theme = 'zwebrain-home'
   name = 'Publications'
   pageRef = '/publications'
   weight = 30
-
-[[menu.main]]
-  name = 'Tech Blogs'
-  pageRef = '/blog'
-  weight = 40
 
 [[menu.main]]
   name = 'Teaching'
@@ -54,12 +55,13 @@ theme = 'zwebrain-home'
   weight = 70
 
 [[menu.main]]
-  name = 'Hobby'
-  pageRef = '/hobby'
-  weight = 80
-  params = { dividerBefore = true }
-
-[[menu.main]]
   name = 'Photo'
   pageRef = '/photo'
+  weight = 80
+  params = { dividerBefore = true, secondary = true }
+
+[[menu.main]]
+  name = 'Hobby'
+  pageRef = '/hobby'
   weight = 90
+  params = { secondary = true }

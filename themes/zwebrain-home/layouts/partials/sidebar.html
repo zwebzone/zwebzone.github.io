@@ -19,9 +19,9 @@
         {{- $divider = .dividerBefore | default false -}}
       {{- end }}
       {{- if $divider }}
-        <span class="nav-divider" aria-hidden="true"></span>
+        <span class="nav-divider{{ if .Params.secondary }} nav-divider-secondary{{ end }}" aria-hidden="true"></span>
       {{- end }}
-      <a class="nav-link{{ if $active }} is-active{{ end }}" href="{{ $menuURL }}">{{ .Name }}</a>
+      <a class="nav-link{{ if .Params.secondary }} is-secondary{{ end }}{{ if $active }} is-active{{ end }}" href="{{ $menuURL }}">{{ .Name }}</a>
     {{- end }}
   </nav>
 

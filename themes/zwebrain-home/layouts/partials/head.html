@@ -3,7 +3,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {{- $title := cond .IsHome .Site.Title (printf "%s | %s" .Title .Site.Title) -}}
   <title>{{ $title }}</title>
-  {{- with .Site.Params.description }}
+  {{- with .Description | default .Site.Params.description }}
   <meta name="description" content="{{ . }}">
   {{- end }}
   {{- if .Params.noindex }}
@@ -24,6 +24,28 @@
   </script>
   {{- $cssVersion := readFile "themes/zwebrain-home/static/css/main.css" | sha256 -}}
   <link rel="stylesheet" href="{{ "css/main.css" | relURL }}?v={{ $cssVersion }}">
+  {{- if eq .Section "blog" }}
+    <link rel="stylesheet" href="{{ "css/research-notes.css" | relURL }}?v={{ readFile "themes/zwebrain-home/static/css/research-notes.css" | sha256 }}">
+    {{ if and .IsPage (not .Params.otv) }}
+      <script defer src="{{ "js/note-navigation.js" | relURL }}?v={{ readFile "themes/zwebrain-home/static/js/note-navigation.js" | sha256 }}"></script>
+    {{ end }}
+  {{- end }}
+  {{- if .HasShortcode "research-map" }}
+    <link rel="stylesheet" href="{{ "css/research-map.css" | relURL }}?v={{ readFile "themes/zwebrain-home/static/css/research-map.css" | sha256 }}">
+    <script defer src="{{ "js/research-map.js" | relURL }}?v={{ readFile "themes/zwebrain-home/static/js/research-map.js" | sha256 }}"></script>
+  {{- end }}
+  {{- if and .IsPage (.HasShortcode "eq") }}
+    <script defer src="{{ "vendor/katex-0.16.22/katex.min.js" | relURL }}"></script>
+    <script defer src="{{ "js/paper-equations.js" | relURL }}?v={{ readFile "themes/zwebrain-home/static/js/paper-equations.js" | sha256 }}"></script>
+  {{- end }}
+  {{- if .Params.otv }}
+    {{- $otvContentVersion := readFile "themes/zwebrain-home/static/css/otv-content.css" | sha256 -}}
+    <link rel="stylesheet" href="{{ "css/otv-content.css" | relURL }}?v={{ $otvContentVersion }}">
+    {{- $otvStyleVersion := readFile "themes/zwebrain-home/static/css/otv.css" | sha256 -}}
+    <link rel="stylesheet" href="{{ "css/otv.css" | relURL }}?v={{ $otvStyleVersion }}">
+    {{- $otvScriptVersion := readFile "themes/zwebrain-home/static/js/otv.js" | sha256 -}}
+    <script src="{{ "js/otv.js" | relURL }}?v={{ $otvScriptVersion }}" defer></script>
+  {{- end }}
   {{- $backgroundJsVersion := readFile "themes/zwebrain-home/static/js/background-lines.js" | sha256 -}}
   <script src="{{ "js/background-lines.js" | relURL }}?v={{ $backgroundJsVersion }}" defer></script>
   {{- $musicTooltipsJsVersion := readFile "themes/zwebrain-home/static/js/music-tooltips.js" | sha256 -}}
